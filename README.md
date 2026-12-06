@@ -39,7 +39,7 @@ I took on the role of a Communications & Platforms intern in the Global Marketin
 | **Audience** | ~300 marketers: local markets, regional managers, HQ global team, leadership |
 | **Platform** | Microsoft 365: SharePoint, Teams, Outlook, Power BI |
 | **My role** | Communications & Platforms (scenario role) |
-| **Deliverables** | Strategy deck, content calendar (Excel), KPI dashboard (Power BI), Excel backup dashboard |
+| **Deliverables** | Strategy deck, content calendar (Excel), KPI dashboard (Power BI) |
 
 ---
 
@@ -76,7 +76,7 @@ The project worked within realistic constraints: Microsoft 365 only, no addition
 | Tool | How I used it |
 | --- | --- |
 | **Power BI Desktop** | Data import, DAX measure, KPI cards, line and column charts, target lines, custom report background |
-| **Microsoft Excel** | Content calendar with data validation, conditional formatting and COUNTIF summaries; KPI data model; backup dashboard with IF-based status logic and charts |
+| **Microsoft Excel** | Content calendar with data validation, conditional formatting and COUNTIF summaries; KPI data model for Power BI |
 | **Microsoft PowerPoint** | 10-slide management presentation with a custom theme, consistent layouts and speaker notes |
 | **SharePoint & Teams** (concept) | Channel framework, governance rules and analytics sources for real data |
 | **Microsoft Copilot** (concept) | Positioned in the workflow as drafting support, with human review before publishing |
