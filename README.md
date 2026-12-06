@@ -4,6 +4,10 @@
 
 ![Project type](https://img.shields.io/badge/Project-Marketing%20Operations-F5A700) ![Tools](https://img.shields.io/badge/Tools-Power%20BI%20%7C%20Excel%20%7C%20PowerPoint%20%7C%20Microsoft%20365-202124) ![Data](https://img.shields.io/badge/Data-Sample%20data-5F6368)
 
+### Dashboard preview
+
+![Lumen Tech KPI dashboard in Power BI](images/KPI_Dashboard.png)
+
 > **Note:** Lumen Tech is a fictional company and all figures are sample data. I created this self-initiated project to show how I approach internal communication, platform governance and performance measurement in a global marketing organisation.
 
 ---
@@ -276,12 +280,6 @@ Using the sample data for the first four months after launch, I analysed the KPI
 - ✅ Delivered a 10-slide management presentation with a consistent visual identity
 
 **What I learned:** good internal communication is less about producing more content and more about structure: clear channels, clear ownership and clear measurement. Building the dashboard also showed me how important clean data preparation is; most of the effort sat in structuring the data correctly before any visual looked right.
-
----
-
-### Dashboard preview
-
-![Lumen Tech KPI dashboard in Power BI](images/KPI_Dashboard.png)
 
 ---
 
