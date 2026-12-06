@@ -282,7 +282,7 @@ Using the sample data for the first four months after launch, I analysed the KPI
 
 ### Dashboard preview
 
-![Lumen Tech KPI dashboard in Power BI](images/powerbi_dashboard.png)
+![Lumen Tech KPI dashboard in Power BI](images/KPI_Dashboard.png)
 
 ---
 
