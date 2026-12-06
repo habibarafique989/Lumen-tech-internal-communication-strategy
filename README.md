@@ -19,7 +19,6 @@
 - [Insights](#insights)
 - [Challenges and how I solved them](#challenges-and-how-i-solved-them)
 - [Outcomes](#outcomes)
-- [Repository structure](#repository-structure)
 - [About me](#about-me)
 
 ---
